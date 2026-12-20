@@ -619,3 +619,45 @@ ul li{
 .compteur-crisa span{
     margin-right:8px;
 }
+/* CORRECTION LISIBILITE DES CARTES SELECTIONNEES */
+
+.activity-card:has(input:checked){
+    background:#eef5ff !important;
+    border:2px solid #1f5fae !important;
+    color:#142e5c !important;
+}
+
+/* Titres */
+
+.activity-card:has(input:checked) strong,
+.activity-card:has(input:checked) .activity-title,
+.activity-card:has(input:checked) .activity-title strong{
+    color:#142e5c !important;
+}
+
+/* Descriptions */
+
+.activity-card:has(input:checked) small{
+    color:#444 !important;
+}
+
+/* Sous-choix BT / HT / Exécutant / Chargé */
+
+.activity-card:has(input:checked) label,
+.activity-card:has(input:checked) .sous-choix{
+    color:#142e5c !important;
+}
+
+/* Textes et aides pédagogiques */
+
+.activity-card:has(input:checked) p,
+.activity-card:has(input:checked) span,
+.activity-card:has(input:checked) div{
+    color:#142e5c !important;
+}
+
+/* Cases à cocher */
+
+.activity-card input{
+    accent-color:#1f5fae;
+}
